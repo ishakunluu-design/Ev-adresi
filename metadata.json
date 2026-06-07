@@ -1,0 +1,6 @@
+{
+  "name": "Tavşan Sayacı",
+  "description": "Haftalık, aylık ve yıllık kişi tabanlı tavşan sayacı uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
